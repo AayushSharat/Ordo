@@ -4,6 +4,13 @@ All notable changes to Ordo. Updates install themselves — summon Ordo and pres
 **Enter** on the "Update Ordo" row. Also on the web:
 [ordo-aayushsharat.vercel.app/changelog.html](https://ordo-aayushsharat.vercel.app/changelog.html).
 
+## [0.3.0] — 2026-12-12
+
+- **New:** **Full Linux desktop support (`x86_64`, X11 and Wayland via XWayland).** Native Rust resident daemon with pre-created hidden window, fuzzy app/file/folder search with live `inotify` watchers, inline calculator with native X11 clipboard copy, web search & keywords, 22 curated GNOME/KDE Settings panels, pins (`Ctrl+P` / `pin` / `unpin`), `keep screen awake`, `fullscreen` suppression (X11/XWayland windows), `create .env` / `open .env`, light/dark theme detection, and bundled `flick-emoji`, `flick-kill`, and `flick-sys` plugins.
+- **Improved:** **Pinned items now keep their original app, folder, or file icon.** Instead of replacing the left icon with a pin glyph, Ordo preserves the item's icon on the left and displays a right-aligned pin badge across idle view, search results, and pin/unpin views on both Windows and Linux.
+- **Improved:** **Portable Windows builds store configuration beside `ordo.exe`.** Keeps portable installs self-contained without writing into `%APPDATA%`.
+- **Improved:** **Faster cold-path responsiveness** and lower startup/summon overhead across the launcher and plugin host.
+
 ## [0.2.9] — 2026-08-11
 
 - **New:** **Fullscreen suppression toggle.** Type `fullscreen` and press Enter to switch whether Ordo stays hidden over exclusive fullscreen apps, presentations, and borderless fullscreen windows. The setting defaults on and persists in your config.
