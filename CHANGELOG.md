@@ -4,6 +4,10 @@ All notable changes to Ordo. Updates install themselves — summon Ordo and pres
 **Enter** on the "Update Ordo" row. Also on the web:
 [ordo-aayushsharat.vercel.app/changelog.html](https://ordo-aayushsharat.vercel.app/changelog.html).
 
+## [0.3.1] — 2026-12-13
+
+- **Fixed:** **Linux autostart no longer gets stuck at 1× scaling on HiDPI screens.** Ordo now reads the live X11 `RESOURCE_MANAGER` (`Xft.dpi`) and `_NET_DESKTOP_GEOMETRY` properties on every summon instead of relying on Xlib's startup-cached `XGetDefault`, fixing tiny popups after GNOME autostart races ahead of `gsd-xsettings` and adapting automatically to display scale or monitor changes.
+
 ## [0.3.0] — 2026-12-12
 
 - **New:** **Full Linux desktop support (`x86_64`, X11 and Wayland via XWayland).** Native Rust resident daemon with pre-created hidden window, fuzzy app/file/folder search with live `inotify` watchers, inline calculator with native X11 clipboard copy, web search & keywords, 22 curated GNOME/KDE Settings panels, pins (`Ctrl+P` / `pin` / `unpin`), `keep screen awake`, `fullscreen` suppression (X11/XWayland windows), `create .env` / `open .env`, light/dark theme detection, and bundled `flick-emoji`, `flick-kill`, and `flick-sys` plugins.

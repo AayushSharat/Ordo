@@ -7,7 +7,7 @@ or run commands — all from one bar.
 Built in native Rust (no Electron, no web runtime), so it stays tiny and instant:
 ~2–4 MB idle RAM, 0% idle CPU, a ~1.5 MB binary, and results in well under a frame.
 
-**Latest release: 0.3.0** — full Linux desktop support (`x86_64`), right-aligned pin badges that keep app/file icons, portable config beside `ordo.exe`, and faster cold-path responsiveness.
+**Latest release: 0.3.1** — live Linux HiDPI scaling refresh after login autostart, full Linux desktop support (`x86_64`), and right-aligned pin badges that keep app/file icons.
 
 ### 🌐 Website & demo video → **[ordo-aayushsharat.vercel.app](https://ordo-aayushsharat.vercel.app)** · 📝 [Changelog](https://ordo-aayushsharat.vercel.app/changelog.html)
 
@@ -23,7 +23,7 @@ Built in native Rust (no Electron, no web runtime), so it stays tiny and instant
 
 ```sh
 tar -xzf Ordo-linux-x86_64.tar.gz
-cd Ordo-0.3.0-linux-x86_64
+cd Ordo-0.3.1-linux-x86_64
 ./install.sh --autostart   # installs to ~/.local/bin/ordo (use --uninstall to remove)
 ```
 
